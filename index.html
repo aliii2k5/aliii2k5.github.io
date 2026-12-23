@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sayed Rahamath Ali — Electronics and Computer Engineering student portfolio.">
+<title>Sayed Rahamath Ali | ECE Portfolio</title>
+<style>
+:root{--bg:#080d18;--surface:#101a2b;--surface2:#0c1422;--text:#f0f5ff;--muted:#aab8cc;--blue:#71bdff;--cyan:#86e2dc;--line:#26364e}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:radial-gradient(ellipse at 82% 5%,#183654 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(8,13,24,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.logo{font-weight:850;letter-spacing:.04em}.logo span{color:var(--blue)}
+.nav{display:flex;gap:22px;flex-wrap:wrap;color:var(--muted);font-size:.92rem}.nav a:hover{color:var(--blue)}
+.hero{min-height:640px;padding:82px 0 72px;display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center}
+.kicker{font-size:.78rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase;color:var(--cyan)}
+h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.05;letter-spacing:-.055em;margin:18px 0}
+h1 span{color:var(--blue)}.intro{max-width:670px;color:var(--muted);font-size:1.1rem}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.button{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:10px;border:1px solid var(--line);font-weight:750;transition:.2s}.button.primary{background:var(--blue);border-color:var(--blue);color:#06111d}.button:hover{transform:translateY(-2px)}
+.portrait-wrap{position:relative;max-width:390px;margin-left:auto}.portrait-glow{position:absolute;inset:8% -5% -4% 8%;border-radius:28px;background:linear-gradient(140deg,#4e9dd8,#17334d);filter:blur(24px);opacity:.4}
+.portrait{position:relative;display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 24%;border:1px solid #526985;border-radius:24px;box-shadow:0 28px 80px #0008}
+.photo-caption{text-align:center;color:var(--muted);font-size:.82rem;margin-top:12px}
+section{padding:60px 0}.eyebrow{color:var(--cyan);font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+h2{font-size:2.1rem;line-height:1.2;letter-spacing:-.035em;margin:7px 0 10px}.section-intro{color:var(--muted);margin:0 0 26px;max-width:720px}
+.panel,.card{background:linear-gradient(145deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:18px;padding:25px}
+.panel p,.card p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card h3{font-size:1.08rem;margin:0 0 8px}.icon{font-size:1.35rem;margin-bottom:10px;display:block}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.tag{font-size:.82rem;padding:4px 10px;border-radius:999px;border:1px solid #315577;background:#142941;color:#cfe9ff}
+.project-meta{font-size:.86rem;color:var(--cyan);margin-bottom:7px}
+.timeline{border-left:2px solid #315577;padding-left:20px}.timeline .card{margin-bottom:15px}
+.contact-links{display:grid;gap:12px}.contact-links a{color:var(--blue);overflow-wrap:anywhere}.contact-links strong{color:var(--text);display:inline-block;min-width:82px}
+footer{border-top:1px solid var(--line);padding:25px 0;text-align:center;color:var(--muted);font-size:.9rem}
+@media(max-width:760px){nav{align-items:flex-start;flex-direction:column;padding:14px 0}.nav{gap:13px}.hero{grid-template-columns:1fr;padding:60px 0;gap:34px}.portrait-wrap{width:min(310px,85%);margin:0 auto}.grid{grid-template-columns:1fr}section{padding:46px 0}}
+</style>
+</head>
+<body>
+<header><nav class="wrap">
+<a class="logo" href="#home">SAYED <span>RAHAMATH ALI</span></a>
+<div class="nav">
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</div>
+</nav></header>
+<main>
+<div class="wrap hero" id="home">
+<div>
+<div class="kicker">Electronics &amp; Computer Engineering</div>
+<h1>Hello, I'm<br><span>Sayed Rahamath Ali.</span></h1>
+<p class="intro">An Electronics and Computer Engineering student who enjoys exploring how hardware and software work together. I’m building my skills in programming, digital electronics, hardware description and circuit design, and turning what I learn into practical engineering projects.</p>
+<div class="buttons"><a class="button primary" href="#projects">Explore my projects ↗</a><a class="button" href="#contact">Connect with me</a></div>
+</div>
+<div class="portrait-wrap">
+<div class="portrait-glow"></div>
+<img class="portrait" src="profile-photo.jpg" alt="Portrait of Sayed Rahamath Ali">
+<div class="photo-caption">Electronics &amp; Computer Engineering Student · Class of 2028</div>
+</div>
+</div>
+
+<section id="about"><div class="wrap">
+<div class="eyebrow">01 / About me</div><h2>Curious by nature. Learning by building.</h2>
+<p class="section-intro">A little about my background, interests and approach to engineering.</p>
+<div class="panel">
+<p>I’m a third-year B.E. Electronics and Computer Engineering student at Crescent University, Chennai. I’m interested in the connection between electronics and computing—from understanding digital logic and describing hardware with Verilog HDL to programming and designing electronic circuits. Alongside my core ECE learning, I have studied database management and programming with C and Python. I value hands-on learning, enjoy understanding how systems work, and aim to keep strengthening my technical foundation through projects and practical experience.</p>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<div class="eyebrow">02 / My expertise</div><h2>Technical skills</h2>
+<p class="section-intro">A snapshot of the technical subjects and skills I have learned.</p>
+<div class="grid">
+<article class="card"><span class="icon">⌨️</span><h3>Programming</h3><p>Programming fundamentals, structured problem-solving and writing code.</p><div class="tags"><span class="tag">C Programming</span><span class="tag">Python</span></div></article>
+<article class="card"><span class="icon">▦</span><h3>Hardware Description</h3><p>Fundamentals of representing and understanding digital hardware logic.</p><div class="tags"><span class="tag">Verilog HDL</span></div></article>
+<article class="card"><span class="icon">⚡</span><h3>Core Electronics</h3><p>Foundational concepts in digital circuits and electronic systems.</p><div class="tags"><span class="tag">Digital Electronics</span></div></article>
+<article class="card"><span class="icon">▤</span><h3>Electronics Design</h3><p>Fundamentals of printed circuit board design.</p><div class="tags"><span class="tag">PCB Design</span></div></article>
+<article class="card"><span class="icon">🗄️</span><h3>Database Management</h3><p>Academic learning in database concepts and data management.</p><div class="tags"><span class="tag">DBMS</span></div></article>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="eyebrow">03 / Selected work</div><h2>Projects</h2>
+<p class="section-intro">A project I have worked on as part of my engineering learning.</p>
+<div class="grid">
+<article class="card">
+<div class="project-meta">ECE · Academic / Practical Project</div>
+<h3>Room Air Temperature Detector</h3>
+<p>A project focused on detecting and monitoring room air temperature. It applies basic electronics and sensor-system concepts to observe the temperature conditions in an indoor environment.</p>
+<div class="tags"><span class="tag">Temperature Sensing</span><span class="tag">Electronics</span><span class="tag">Monitoring</span></div>
+<p style="font-size:.86rem;margin-top:15px">Detailed components, controller, circuit diagram and implementation notes can be added after confirming the exact setup used.</p>
+</article>
+<article class="card">
+<div class="project-meta">In progress · Portfolio development</div>
+<h3>More engineering work coming soon</h3>
+<p>I’m continuing to develop my skills and plan to document future work with clear project objectives, implementation details, results and source-code links.</p>
+<div class="tags"><span class="tag">Digital Design</span><span class="tag">Embedded Systems</span><span class="tag">ECE</span></div>
+</article>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<div class="eyebrow">04 / Practical learning</div><h2>Experience</h2>
+<p class="section-intro">Industry and hands-on learning experience.</p>
+<div class="timeline"><article class="card"><h3>Embedded Systems Internship</h3><p>Completed an internship in Embedded Systems. Organisation name, duration, tools and specific responsibilities can be added when those details are confirmed.</p></article></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<div class="eyebrow">05 / Education</div><h2>Academic background</h2>
+<div class="card"><h3>B.E. — Electronics and Computer Engineering</h3><p>Crescent University, Chennai</p><p style="font-size:.9rem;margin-top:8px">Third year · Expected graduation: 2028</p></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="eyebrow">06 / Contact</div><h2>Let’s connect.</h2>
+<p class="section-intro">Interested in engineering, learning opportunities and meaningful technical collaboration? Reach out through the links below.</p>
+<div class="panel contact-links">
+<div><strong>Email</strong> <a href="mailto:sayedaliii1224@gmail.com">sayedaliii1224@gmail.com</a></div>
+<div><strong>GitHub</strong> <a href="https://github.com/aliii2k5" target="_blank" rel="noopener">github.com/aliii2k5</a></div>
+<div><strong>LinkedIn</strong> <a href="https://www.linkedin.com/in/sayed-ali-4a3703209/" target="_blank" rel="noopener">linkedin.com/in/sayed-ali-4a3703209</a></div>
+</div>
+</div></section>
+</main>
+<footer>© 2026 Sayed Rahamath Ali · Electronics and Computer Engineering</footer>
+</body></html>
